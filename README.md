@@ -33,3 +33,7 @@ It separates reproduced failures from concerns that still need checking.
 In fix mode, Harden can edit the project after reporting its findings.
 It asks before destructive, irreversible, production, externally visible or materially costly actions unless you have already authorised them.
 The final summary covers changes, checks, remaining risks and anything it could not verify.
+
+## Licence
+
+Harden is available under the [MIT licence](LICENSE).

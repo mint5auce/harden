@@ -5,6 +5,7 @@ description: >-
   Use for /harden, broad reliability reviews and production readiness checks.
   Rank risks from evidence and verify fixes in small batches.
   Prefer a narrower workflow for a single reported bug, a diff review or purely visual polish.
+license: MIT
 ---
 
 # Harden
