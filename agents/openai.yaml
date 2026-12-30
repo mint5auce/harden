@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harden"
+  short_description: "Find and fix reliability risks in existing projects"
+  default_prompt: "Use $harden to review this project, report the highest-impact risks first, then fix and verify them in small batches."
