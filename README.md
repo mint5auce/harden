@@ -8,18 +8,30 @@ Harden can reproduce the problem, show which rows caused the discrepancy and add
 
 ## Install in Codex
 
-1. Download [harden-v0.1.0.zip](https://github.com/mint5auce/harden/releases/download/v0.1.0/harden-v0.1.0.zip) and extract it.
-   The [release notes](https://github.com/mint5auce/harden/releases/tag/v0.1.0) include the SHA-256 checksum.
-2. Find the `harden` folder containing `SKILL.md` and `agents/openai.yaml`.
+### Install with the skills CLI
+
+Run this command from the project where you want to use Harden.
+
+```sh
+npx skills add mint5auce/harden -a codex
+```
+
+The [skills CLI](https://skills.sh/docs/cli) reports anonymous installation data by default.
+Harden itself collects no usage data.
+
+### Install from the release ZIP
+
+1. Download [harden-v0.1.1.zip](https://github.com/mint5auce/harden/releases/download/v0.1.1/harden-v0.1.1.zip) and extract it.
+   The [release notes](https://github.com/mint5auce/harden/releases/tag/v0.1.1) include the SHA-256 checksum.
+2. Find the `harden` folder containing `SKILL.md`, `LICENSE` and `agents/openai.yaml`.
    Copy that folder into `~/.agents/skills/` for personal use or into `.agents/skills/` at the root of one project.
    On Windows, the personal skills directory is `%USERPROFILE%\.agents\skills\`.
-3. Start a new Codex session in the project and select `$harden`.
 
 See [Codex skills](https://developers.openai.com/codex/skills/) for other installation options.
 
 ## Use Harden
 
-Start with **`$harden audit`** for a read-only review.
+Start a new Codex session in your project and use **`$harden audit`** for a read-only review.
 Harden reports numbered findings with the trigger, consequences, evidence and a proposed fix and test.
 It separates reproduced failures from concerns that still need checking.
 
